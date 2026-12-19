@@ -14,8 +14,8 @@ void main() {
 
     for (String line : program) {
         try {
-            Command cmd = Utils.parseCommand(line);
-            StepResult result = Utils.execute(currentState, cmd);
+            Command cmd = Parser.parseCommand(line);
+            StepResult result = StepExecutor.execute(currentState, cmd);
             currentState = result.state();
             IO.println(result.output());
         } catch (IllegalArgumentException e) {
