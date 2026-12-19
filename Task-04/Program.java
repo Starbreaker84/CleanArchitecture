@@ -1,3 +1,5 @@
+import java.util.List;
+
 void main() {
     var program = List.of(
             "move 100",
